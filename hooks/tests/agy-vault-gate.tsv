@@ -1,0 +1,10 @@
+# agy vault-gate.sh: continue after >=1 edit or >=5 tools since last explicit user prompt
+continue	-	{"conversationId":"c1","transcriptPath":"/home/kev/.config/agents/hooks/tests/agy-transcripts/edit.jsonl","continuationActive":false}
+continue	-	{"conversationId":"c1","transcriptPath":"/home/kev/.config/agents/hooks/tests/agy-transcripts/five-tools.jsonl","continuationActive":false}
+none	-	{"conversationId":"c1","transcriptPath":"/home/kev/.config/agents/hooks/tests/agy-transcripts/two-reads.jsonl","continuationActive":false}
+none	-	{"conversationId":"c1","transcriptPath":"/home/kev/.config/agents/hooks/tests/agy-transcripts/edit-before-prompt.jsonl","continuationActive":false}
+none	-	{"conversationId":"c1","transcriptPath":"/home/kev/.config/agents/hooks/tests/agy-transcripts/edit.jsonl","continuationActive":true}
+none	-	{"conversationId":"c1","transcriptPath":"/nonexistent/x.jsonl","continuationActive":false}
+none	-	{"conversationId":"c1","transcriptPath":"/home/kev/.config/agents/hooks/tests/agy-transcripts/stop-already-blocked.jsonl","continuationActive":false}
+none	-	{"conversationId":"c1","transcriptPath":"/home/kev/.config/agents/hooks/tests/agy-transcripts/edit.jsonl","executionNum":1,"continuationActive":false}
+none	-	{"conversationId":"c1","transcriptPath":"/home/kev/.config/agents/hooks/tests/agy-transcripts/edit.jsonl","fullyIdle":false,"continuationActive":false}

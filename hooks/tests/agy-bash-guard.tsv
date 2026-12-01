@@ -1,0 +1,13 @@
+# agy bash-guard.sh: package installs, Spring @*Mapping greps, zsh =word, make/cmake under nob.c
+deny	run_command	sudo pacman -S jq	/tmp
+deny	run_command	pip3 install requests	/tmp
+deny	run_command	npm i lodash	/tmp
+deny	run_command	rg -n '@GetMapping' src/main/java	/tmp
+deny	run_command	echo =====	/tmp
+deny	run_command	[ "$x" == y ]	/tmp
+allow	run_command	pacman -Ss jq	/tmp
+allow	run_command	rg -n '@GetMapping' src/OrderResource.java	/tmp
+allow	run_command	rg -n '@GetMapping' src # not in scan	/tmp
+allow	run_command	echo '====='	/tmp
+allow	run_command	[ "$x" = y ]	/tmp
+allow	run_command	make	/tmp

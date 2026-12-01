@@ -1,0 +1,8 @@
+# agy html-no-external.sh: report HTML must be self-contained
+deny	-	{"hookEventName":"PreToolUse","cwd":"/tmp","toolCall":{"id":"1","name":"write_file","args":{"Path":"/tmp/r.html","Content":"<script src=\"https://cdn.example.com/a.js\"></script>"}}}
+deny	-	{"hookEventName":"PreToolUse","cwd":"/tmp","toolCall":{"id":"2","name":"edit_file","args":{"Path":"/tmp/r.htm","Replacement":"<link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css\">"}}}
+deny	-	{"hookEventName":"PreToolUse","cwd":"/tmp","toolCall":{"id":"3","name":"write_to_file","args":{"TargetFile":"/tmp/r.html","CodeContent":"body{background:url(//cdn.x/bg.png)}"}}}
+deny	-	{"hookEventName":"PreToolUse","cwd":"/tmp","toolCall":{"id":"4","name":"replace_file_content","args":{"TargetFile":"/tmp/r.html","ReplacementContent":"fetch(\"https://api.example.com\")"}}}
+deny	-	{"hookEventName":"PreToolUse","cwd":"/tmp","toolCall":{"id":"5","name":"multi_replace_file_content","args":{"TargetFile":"/tmp/r.html","ReplacementChunks":[{"ReplacementContent":"@import \"other.css\";"}]}}}
+allow	-	{"hookEventName":"PreToolUse","cwd":"/tmp","toolCall":{"id":"6","name":"write_file","args":{"Path":"/tmp/r.html","Content":"<a href=\"https://example.com\">link</a><style>body{color:red}</style>"}}}
+allow	-	{"hookEventName":"PreToolUse","cwd":"/tmp","toolCall":{"id":"7","name":"write_file","args":{"Path":"/tmp/r.js","Content":"fetch(\"https://api.example.com\")"}}}

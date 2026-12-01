@@ -1,0 +1,6 @@
+# agy weekly-due.sh: injectSteps when newest weekly review is 7+ days old
+none	-	{"hookEventName":"SessionStart"}	-	WEEKLY_NOTES_DIR=/home/kev/.config/agents/hooks/tests/weekly-due/recent WEEKLY_TODAY=2026-11-06
+none	-	{"hookEventName":"SessionStart"}	-	WEEKLY_NOTES_DIR=/home/kev/.config/agents/hooks/tests/weekly-due/recent WEEKLY_TODAY=2026-11-09
+output	-	{"hookEventName":"SessionStart"}	-	WEEKLY_NOTES_DIR=/home/kev/.config/agents/hooks/tests/weekly-due/recent WEEKLY_TODAY=2026-11-10
+output	-	{"hookEventName":"SessionStart"}	-	WEEKLY_NOTES_DIR=/home/kev/.config/agents/hooks/tests/weekly-due/decoy WEEKLY_TODAY=2026-11-06
+output	-	{"hookEventName":"SessionStart"}	-	WEEKLY_NOTES_DIR=/home/kev/.config/agents/hooks/tests/weekly-due/missing WEEKLY_TODAY=2026-11-06

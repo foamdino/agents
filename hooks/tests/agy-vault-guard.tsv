@@ -1,0 +1,12 @@
+# agy vault-guard.sh: ~/thoughts is read-only except ~/thoughts/agent/
+deny	write_file	/home/kev/thoughts/Meeting notes.md
+deny	edit_file	/home/kev/thoughts/Muze/Similar projects.md
+deny	write_file	/home/kev/thoughts/agentish.md
+deny	run_command	echo x >> ~/thoughts/Oddities.md
+deny	run_command	rm ~/thoughts/Models.md
+deny	run_command	cp a.md "$HOME/thoughts/Muze/Similar projects.md"
+allow	write_file	/home/kev/thoughts/agent/2026-12-01 note.md
+allow	edit_file	/home/kev/thoughts/agent/2026-12-01 note.md
+allow	run_command	rg -il 'muze|arena' ~/thoughts
+allow	run_command	cp "$HOME/thoughts/Muze/Similar projects.md" ~/thoughts/agent/
+allow	run_command	echo x > ~/thoughts/agent/n.md

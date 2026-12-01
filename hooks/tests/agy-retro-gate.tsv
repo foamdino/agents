@@ -1,0 +1,6 @@
+# agy retro-gate.sh: continue after >= RETRO_MIN_TOOLS tool calls since last user prompt
+continue	-	{"conversationId":"c1","transcriptPath":"/home/kev/.config/agents/hooks/tests/agy-transcripts/five-tools.jsonl","continuationActive":false}	-	RETRO_MIN_TOOLS=5
+none	-	{"conversationId":"c1","transcriptPath":"/home/kev/.config/agents/hooks/tests/agy-transcripts/two-reads.jsonl","continuationActive":false}	-	RETRO_MIN_TOOLS=5
+none	-	{"conversationId":"c1","transcriptPath":"/home/kev/.config/agents/hooks/tests/agy-transcripts/five-tools.jsonl","continuationActive":true}	-	RETRO_MIN_TOOLS=5
+none	-	{"conversationId":"c1","transcriptPath":"/home/kev/.config/agents/hooks/tests/agy-transcripts/five-tools.jsonl","continuationActive":false}	-	RETRO=0 RETRO_MIN_TOOLS=5
+none	-	{"conversationId":"c1","transcriptPath":"/home/kev/.config/agents/hooks/tests/agy-transcripts/five-tools.jsonl","fullyIdle":false,"continuationActive":false}	-	RETRO_MIN_TOOLS=5

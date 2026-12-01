@@ -1,0 +1,6 @@
+# agy artifact-scratchpad-only.sh: never publish HTML or files outside artifactDirectoryPath as artifacts
+deny	-	{"hookEventName":"PreToolUse","cwd":"/tmp","artifactDirectoryPath":"/tmp/brain/1","toolCall":{"id":"1","name":"write_file","args":{"Path":"/tmp/brain/1/report.html","Content":"<h1>r</h1>","ArtifactMetadata":{"UserFacing":true,"Summary":"r","RequestFeedback":false}}}}
+deny	-	{"hookEventName":"PreToolUse","cwd":"/tmp","artifactDirectoryPath":"/tmp/brain/1","toolCall":{"id":"2","name":"write_file","args":{"Path":"/tmp/proj/plan.md","Content":"# p","ArtifactMetadata":{"UserFacing":true,"Summary":"p","RequestFeedback":false}}}}
+deny	-	{"hookEventName":"PreToolUse","cwd":"/tmp","artifactDirectoryPath":"/tmp/brain/1","toolCall":{"id":"3","name":"write_file","args":{"Path":"/tmp/brain/1/../escape.md","Content":"# p","ArtifactMetadata":{"UserFacing":true,"Summary":"p","RequestFeedback":false}}}}
+allow	-	{"hookEventName":"PreToolUse","cwd":"/tmp","artifactDirectoryPath":"/tmp/brain/1","toolCall":{"id":"4","name":"write_file","args":{"Path":"/tmp/brain/1/plan.md","Content":"# p","ArtifactMetadata":{"UserFacing":true,"Summary":"p","RequestFeedback":false}}}}
+allow	-	{"hookEventName":"PreToolUse","cwd":"/tmp","artifactDirectoryPath":"/tmp/brain/1","toolCall":{"id":"5","name":"write_file","args":{"Path":"/tmp/proj/report.html","Content":"<h1>local</h1>"}}}
